@@ -15,7 +15,8 @@
 - Fine-tuned on company documentation
 - More accurate for specific use cases
 - Higher initial setup cost
-
+## [Chatbot.com](chatbot.com/ai)
+-the cheapest option
 ## Build from Scratch
 - Requires significant development hours
 - Complete control over functionality
