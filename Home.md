@@ -5,7 +5,7 @@
 - Natural language processing capabilities
 - Visual flow builder
 
-## Inkeep.com
+## [Inkeep.com](inkeep.com)
 - $600 per month
 - Specialized documentation chatbot
 - Enterprise-ready solution
@@ -16,14 +16,14 @@
 - More accurate for specific use cases
 - Higher initial setup cost
 ## [Chatbot.com](chatbot.com/ai)
--the cheapest option
+= The cheapest option
 ## Build from Scratch
 - Requires significant development hours
 - Complete control over functionality
 - High complexity
 - Extensive technical expertise needed
 
-## EdenAI
+## [EdenAI](edenai.co)
 - Pay as you go pricing model
 - Multiple AI model integrations
 - Flexible scaling options
